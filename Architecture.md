@@ -1,4 +1,4 @@
-- Blazor WASM + ASP.NET Core Minimal API
+- Blazor WASM + ASP.NET Core Minimal REST API
 - Allow user to use any server (let them set it before they log in)
 > Use localstorage or something to store this info. Also add a /ping endpoint to API to check if the server is valid
 > https://github.com/Blazored/LocalStorage
